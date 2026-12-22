@@ -18,9 +18,9 @@ Version := "1.4.0",
 Date := "17/11/2013", # dd/mm/yyyy format
 License := "LGPL-2.1-or-later",
 
-PackageWWWHome := "http://www.gap-system.org/HostedGapPackages/pargap/",
+PackageWWWHome := "https://github.com/gap-packages/pargap",
 
-ArchiveURL := Concatenation( ~.PackageWWWHome, "pargap-", ~.Version ),
+ArchiveURL := Concatenation( ~.PackageWWWHome, "/archive/refs/tags/Version-", ~.Version ),
 ArchiveFormats := ".tar.gz",
 
 Persons := [
@@ -57,7 +57,7 @@ Persons := [
     IsAuthor      := false,
     IsMaintainer  := true,
     Email         := "alexk@mcs.st-andrews.ac.uk",
-    WWWHome       := "http://www.cs.st-andrews.ac.uk/~alexk/",
+    WWWHome       := "https://olexandr-konovalov.github.io/",
     PostalAddress := Concatenation( [
                      "School of Computer Science\n",
                      "University of St Andrews\n",
@@ -71,8 +71,8 @@ Status := "accepted",
 CommunicatedBy := "Steve Linton (St Andrews)",
 AcceptDate := "07/1999",
 
-README_URL := Concatenation( ~.PackageWWWHome, "README" ),
-PackageInfoURL := Concatenation( ~.PackageWWWHome, "PackageInfo.g" ),
+README_URL := "https://raw.githubusercontent.com/gap-packages/pargap/HEAD/README",
+PackageInfoURL := "https://raw.githubusercontent.com/gap-packages/pargap/HEAD/PackageInfo.g",
 
 AbstractHTML := 
 "The ParGAP (Parallel GAP) package implements Master-Slave parallelism  on \
