@@ -48,7 +48,7 @@ implementations that are known to work with ParGAP are
 They  can be downloaded from their website, or may be available via  your 
 operating system's standard package management mechanism.
 
-This version of ParGAP has an issue on Macs when when using  both  MPINU2 
+This version of ParGAP has an issue on Macs when using  both  MPINU2 
 and a system MPI implementation, so we recommend using the original MPINU 
 library on these systems.
 
@@ -61,7 +61,7 @@ ParGAP. Usually, this will be the directory `pkg'  in  the  hierarchy  of
 your version of GAP 4. Also note that  currently  it is not possible   to 
 have the `pkg' directory  separate  from  GAP's  `pkg' directory; we hope 
 to  remedy  this  in  future  versions  of ParGAP  (so  that it will also 
-possible  to  keep  an   additional  `pkg'  directory   in  your  private 
+be possible  to  keep  an   additional  `pkg'  directory   in  your  private 
 directories; section "ref:Installing GAP Packages" of the GAP 4 reference 
 manual gives details on how to do this, when it's  possible.) (If you are 
 not  a system administrator and your system administrator  won't  install 
@@ -338,7 +338,7 @@ If you use ParGAP to solve a problem then please send a  short  email  to
 
        /tmp/pargapmpi-ssh.$$
        
-    where $$ is replaced by the the process id of the ParGAP process.
+    where $$ is replaced by the process id of the ParGAP process.
 
 3.  If the connection dies at random, after some period of time:
     You can experiment with SO_KEEPALIVE and variants.  (man  setsockopt)
@@ -388,7 +388,7 @@ If you use ParGAP to solve a problem then please send a  short  email  to
 1.  Line  editing  at the GAP command prompt is  unlikely  to  work  when 
     ParGAP is invoked with an MPI launcher, since they tend to  do  their 
     own processing of the terminal I/O (stdin/stdout/stderr)  which  does 
-    not work well either the readline library used in newer  versions  of 
+    not work well with either the readline library used in newer  versions  of 
     GAP or the in-built terminal editing in earlier versions of GAP.   It 
     may  be  useful  to run ParGAP  through  the  `rlwrap'  utility,   if 
     available. For example, if ParGAP is run using `mpiexec',   then  try
@@ -400,7 +400,7 @@ If you use ParGAP to solve a problem then please send a  short  email  to
     more information, try `man rlwrap'.
 
 2.  The command `FlushAllMsgs()' is not available when using a system MPI 
-    implementation,   since it tests show  that  `ProbeMsgNonBlocking()', 
+    implementation,   since tests show  that  `ProbeMsgNonBlocking()', 
     which it uses cannot be relied upon to always return `true' the first 
     time that it is called after a message has been sent. If your  system 
     MPI   implementation  does  exhibit   this  desired   behaviour   for 
@@ -410,7 +410,7 @@ If you use ParGAP to solve a problem then please send a  short  email  to
     function.
 
 3.  The command `ParReset()' (see~"ParReset") is not available when using 
-    a system MPI implementation. When using a MPINU library,  the  slaves 
+    a system MPI implementation. When using an MPINU library,  the  slaves 
     are launched by ParGAP itself and so can be contacted and  restarted, 
     but with a system MPI library the slaves are  launched  by  `mpiexec' 
     (or  whichever MPI launcher you use) and  so  cannot  be  reset  from 
@@ -436,7 +436,7 @@ If you use ParGAP to solve a problem then please send a  short  email  to
       mpiexec -n 3 pargap -s 3g
 
     The `-a' and `-m' switches can also be used to control memory  usage. 
-    See the GAP Reference Manuel for further information.
+    See the GAP Reference Manual for further information.
 
 News of any other issues or solutions would be gratefully accepted.
 

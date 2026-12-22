@@ -500,7 +500,7 @@ The next section describes how to make this code more efficient.
 A more efficient parallelization would partition the matrix into sets
 of adjacent rows, and send an entire set as a single `taskInput'.
 This would minimize the communication overhead, since the network latency
-varies only slowly with message sizxe, but linearly with the number
+varies only slowly with message size, but linearly with the number
 of messages.  To minimize network latency, one adds an extra parameter
 to `MasterSlave()' in order to bundle, perhaps, up to 5 tasks at a time.
 
@@ -654,7 +654,7 @@ using the TOP-C model.
 \indextt{MasterSlave()!raw}
 \atindex{example!ParMultMat revisited}%
 {@example!\noexpand`ParMultMat' revisited}
-Finally, we given an example of a variation of `MasterSlave()', based
+Finally, we give an example of a variation of `MasterSlave()', based
 on a ``raw'' `MasterSlave()'.  These versions are designed for the
 common case of legacy code that contains deeply nested parentheses.
 The `taskInput' may be generated inside several nested loops, making
@@ -667,7 +667,7 @@ nested loops, we are in the situation of programming the ``opposite of a
 {\GAP} iterator'' (see~"ref:iterators" in the Reference Manual).  
 We are already producing successive iterator values, and we wish to 
 ``stuff them back into some iterator''.  Until {\GAP} develops such a
-language construct `:-)' , the following example of a ``raws'' 
+language construct `:-)' , the following example of a ``raw'' 
 `MasterSlave()' demonstrates a solution.
 Before studying this example, please review the sequential version,
 `SeqMultMat()' near the beginning of section~"ParMultMat".

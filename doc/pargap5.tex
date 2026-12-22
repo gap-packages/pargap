@@ -20,7 +20,7 @@ overall context of the TOP-C model.
 
 \index{task}
 *task*:&
-    A task is a function that that takes a single argument,  <taskInput>,
+    A task is a function that takes a single argument,  <taskInput>,
     reads certain globally shared data, the *shared data*, and computes a
     result, the <taskOutput>. Hence, given the same task  input  and  the
     same shared data, a task should always compute the same task  output.
@@ -151,7 +151,7 @@ most applications will not call for a `REDO_ACTION'.
 \index{efficiency}
 There  are  two  common  reasons  for  loss  of  efficiency  in  parallel
 applications. One is a lack of enough tasks,  so  that  some  slaves  are
-starverd for work while waiting for the next task input. A  second  reson
+starved for work while waiting for the next task input. A  second  reason
 is that the ratio of communication time to compilation time is too large.
 The second case, poor communication efficiency, is the more common one.
 
@@ -332,11 +332,11 @@ If, however, the second version of the task finishes before the  original
 version, then the time for the second  task  is  recorded.  Further,  the
 output from the second task will be used, and any output  resulting  from
 the original task will  be  ignored.  `MasterSlave()'  then  periodically
-checks until the ration of the time spent so far on the original  version
+checks until the ratio of the time spent so far on the original  version
 of the task is at least `slaveTaskTimeFactor' times greater than the time
 spent on the second version of the task, then the process  executing  the
 original version of the task is then declared dead. No  further  messages
-from the process executing  original  task  will  be  recognized  and  no
+from the process executing  the original  task  will  be  recognized  and  no
 further messages will be sent to that slave process.
 
 A future version of this distribution will  include  direct  support  for

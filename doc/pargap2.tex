@@ -68,7 +68,7 @@ functions.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \Section{Slave Listener Commands}
 
-The  slave  listener  commands  are  implementd   in   `slavelist.g'   in
+The  slave  listener  commands  are  implemented   in   `slavelist.g'   in
 {\ParGAP}'s `lib' directory. Most procedures are short, and can  also  be
 read online by using {\GAP}'s `Print' command, e.g.~try:  `Print(SendMsg,
 "\\n");' (the newline is needed only to get back to a  clean  ```gap> '''
@@ -167,7 +167,7 @@ is a positive integer.
 Evaluate <stringCmd> on all processes, where  <stringCmd>  is  a  command
 inside  double  quotes  so  that  it  is  passed  as   a   string   (like
 `BroadcastMsg()' (see~"BroadcastMsg"),  but  `ParEval()'  (see~"ParEval")
-also executes on the master and also returns a value based on  result  on
+also executes on the master and also returns a value based on  the result  on
 the master.)
 
 \>PrintToString( <object> [, ...] )
@@ -232,7 +232,7 @@ allow you to re-declare an old function or variable. The net effect is to
 remove the old value, and allow one to again call `InstallGlobalFunction'
 and `InstallValue'. This  eliminates  the  necessity  for  `Reread()'  in
 {\ParGAP}, and it also makes it easier to place the commands in  a  local
-file, and using a simple `Read()' instead of `ParRead()'. It  also  makes
+file, and use a simple `Read()' instead of `ParRead()'. It  also  makes
 it easier to interactively re-declare and re-install functions.
 
 \>ParInstallValue( <gvar>, <value> ) F
