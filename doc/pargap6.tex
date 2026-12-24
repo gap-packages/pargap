@@ -94,7 +94,7 @@ We first briefly explain some MPI concepts.
 
 *collective communication*:& 
     The MPI standard also provides for *collective communication*,  which
-    sets up a barrier in which all process within the named  communicator
+    sets up a barrier in which all processes within the named  communicator
     must participate. One process is distinguished as the *root*  process
     in cases of  asymmetric  usage.  {\ParGAP}  does  not  implement  any
     collective communication (although you can easily emulate it using  a
@@ -270,9 +270,9 @@ Here is a complete  listing  of  the  low  level  commands  available  in
 remaining ones are not recommended for most users. Nevertheless,  it  may
 be useful to others for more sophisticated applications.
 
-For most of these commands, the source code is the ultimat documentation.
+For most of these commands, the source code is the ultimate documentation.
 However, you may be able to guess at the meaning of many of them based on
-their names and their similarity  UNIX  system  calls  (in  the  case  of
+their names and their similarity  to UNIX  system  calls  (in  the  case  of
 `UNIX_...') or MPI commands (in  the  case  of  `MPI...').  Some  of  the
 commands will also show you their calling parameters if called  with  the
 wrong number of arguments. Many  of  the  MPI  commands  have  simplified

@@ -32,7 +32,7 @@ default one, "./procgroup".  Hence, the "mpirun" utility from MPICH
 should work here, too.  (Don't forget to modify the procgroup file for
 your site when you use it.  You may also have to change localhost to a
 specific hostname if localhost is not hosts.equiv at your site.)  This
-code is placed in the public domain, with with hopes that others will
+code is placed in the public domain, with hopes that others will
 extend it along the same philosophical lines.  The authors would
 appreciate receiving any extensions to this code, so as to possibly
 integrate them into future versions.

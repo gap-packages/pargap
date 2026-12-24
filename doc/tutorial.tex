@@ -120,7 +120,7 @@ Section~"Installing ParGAP" for the details.) Instead of invoking `gap',
 one  then  invokes  the  supplied  shell
 script,  `pargap.sh',  (possibly  modified  and/or  renamed;  again   see
 Section~"Running ParGAP" for the details). Observe that unlike most other
-{\GAP} packages, one should not  call  `LoadPackage()'  function  from
+{\GAP} packages, one should not  call  the `LoadPackage()'  function  from
 within a {\GAP} session to start {\ParGAP}. As usual,  master  and  slave
 processes read a  `.gaprc'  file  in  the  home  directory,  if  present.
 
@@ -135,7 +135,7 @@ where `<num>' is the total number of copies of `pargap.sh' that you wish to
 run. If, instead, {\ParGAP} is built to use MPINU, the subset MPI implementation
 included with {\ParGAP}, then you should invoke `pargap.sh' directly,
 and {\ParGAP} will start up the slave processes itself. For details of these, 
-it looks  for  a  file  named  `procgroup'  file  in  the  current
+it looks  for  a  file  named  `procgroup'  in  the  current
 directory, but can be directed  to  use  a  different  file  through  the
 `-p4pg' switch. Hence, if one always uses {\ParGAP}
 with the slave processes specified in `myprocgroup.big', one may wish  to
@@ -198,7 +198,7 @@ which this proceedings is based, where he  made  a  general  request  for
 streaming functionality to be implemented in some software system.
 
 The idea of streaming is that one may have two algorithms for  solving  a
-problem. One would like to to solve the  problem  simultaneously  on  two
+problem. One would like to solve the  problem  simultaneously  on  two
 processors, each using a distinct algorithm.  Whichever  processor  finds
 the solution first should report back to the master process.  The  master
 process should then interrupt the other slave, so as to make it available
@@ -410,7 +410,7 @@ among slave processes, resulting in a  speedup  that  is  linear  in  the
 number of slaves.
 
 In  general,  the  parallel  efficiency  of  an  application,  with   its
-concommitant decisions about concurrency of  slave  tasks  are  typically
+concomitant decisions about concurrency of  slave  tasks,  is  typically
 determined by the actions chosen  by  `<CheckTaskResult>()'.  The  sample
 below is a standard {\ParGAP} ``idiom'' that allows one to easily set  up
 reasonable concurrency in a parallel application.
